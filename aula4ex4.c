@@ -16,5 +16,7 @@ int main() {
         case 3:
             printf("Indicar area vip.\n");
             break;
+        default:
+            printf("Valor inválido!");
     }
 }
